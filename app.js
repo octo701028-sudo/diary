@@ -22,12 +22,12 @@ loadPractice(currentDay);
 
 buttons.forEach((btn, index) => {
   btn.addEventListener("click", () => {
-    if (localStorage.getItem("checkedDay") == currentDay) {
+    if (localStorage.getItem("checkedDay" + currentDay)) {
       alert("今天已打卡！");
       return;
     }
-    localStorage.setItem("checkedDay", currentDay);
-    localStorage.setItem("day"+currentDay, index+1);
+    localStorage.setItem("checkedDay" + currentDay, true);
+    localStorage.setItem("day" + currentDay, index+1);
     if (currentDay < 21) {
       currentDay++;
       localStorage.setItem("currentDay", currentDay);
