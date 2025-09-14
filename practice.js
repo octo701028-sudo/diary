@@ -1,0 +1,23 @@
+const practices = [
+  {day:1,declaration:"我是能量的創造者，我的內在狀態決定外在世界。",freq:"穩定、清晰",choice:"喝水時意識到水正在淨化並滋養我。",evidence:"看到重複數字111。",transform:"這是宇宙在示範它的語言。",oil:"薰衣草：安定心神，調整基礎頻率。"},
+  {day:2,declaration:"我是值得富足與支持的人。",freq:"安心、信任",choice:"買早餐時對店員微笑。",evidence:"朋友提到『你應該把作品拿出來分享』。",transform:"懂的人正在靠近。",oil:"乳香：連結高我，增強信任。"},
+  {day:3,declaration:"我自然流動於靈感與創造之中。",freq:"靈感、自由",choice:"隨手記錄下靈光乍現的想法。",evidence:"數字333在通知中出現。",transform:"瘋狂正是創造的門。",oil:"檸檬：清晰與淨化，啟動靈感。"},
+  {day:4,declaration:"我選擇信任未知的道路。",freq:"順流、放鬆",choice:"焦慮時深呼吸三次。",evidence:"在街上看到『FLOW』字樣。",transform:"我的信任就是最大的行動。",oil:"雪松：穩定與接地。"},
+  {day:5,declaration:"我的存在本身就有價值。",freq:"自信、肯定",choice:"勇敢分享我的願景。",evidence:"有人回應『這聽起來很棒』。",transform:"價值是被需要時才顯化。",oil:"佛手柑：舒緩焦慮，提升自信。"},
+  {day:6,declaration:"我就是愛，愛透過我流動。",freq:"溫柔、感恩",choice:"對身邊的人說一句鼓勵或謝謝。",evidence:"有人意外送我飲料。",transform:"偶然即是宇宙的語言。",oil:"快樂鼠尾草：放鬆與愛的流動。"},
+  {day:7,declaration:"我的內在與外在已然合一。",freq:"整合、自由",choice:"翻閱七天日記，承認每個印證。",evidence:"數字777出現。",transform:"小步驟已是巨大轉變的開始。",oil:"迷迭香：清明整合，支持循環完成。"},
+  {day:8,declaration:"我的行動就是顯化的容器。",freq:"行動、專注",choice:"完成一件小事。",evidence:"意外得到能支持行動的建議。",transform:"每個小行動都是能量累積。",oil:"薄荷：行動與專注。"},
+  {day:9,declaration:"我的能量能吸引共鳴的人事物。",freq:"共鳴、吸引",choice:"主動分享一句話或圖片。",evidence:"對方正好需要這訊息。",transform:"種子已經種下。",oil:"甜橙：吸引共鳴與喜悅。"},
+  {day:10,declaration:"我正在與宇宙共同創造。",freq:"合作、流動",choice:"尋找小小合作的機會。",evidence:"有人談到合作或共創。",transform:"宇宙正在篩選對的人。",oil:"綠薄荷：清新合作能量。"},
+  {day:11,declaration:"金錢是能量的流動，也是愛的形式。",freq:"豐盛、流動",choice:"用感恩的心付出一筆小錢。",evidence:"得到折扣或回饋。",transform:"這是我與金錢共舞的證據。",oil:"肉桂：與金錢能量共舞。"},
+  {day:12,declaration:"我的聲音本身就有力量。",freq:"表達、清晰",choice:"勇敢說出一個想法。",evidence:"有人給予正向回應。",transform:"聲音本身就是能量印記。",oil:"藍膠尤加利：打開聲音與表達。"},
+  {day:13,declaration:"我的創造值得被看見。",freq:"勇氣、顯現",choice:"把一個作品或靈感公開。",evidence:"有人主動給出回饋。",transform:"我已經點亮了訊號，回聲會到來。",oil:"依蘭依蘭：勇氣展現與創造力。"},
+  {day:14,declaration:"我的能量是無限的泉源。",freq:"再生、持續",choice:"給自己一個小休息。",evidence:"休息後靈感出現。",transform:"休息就是能量投資。",oil:"檀香：持續與內在再生。"},
+  {day:15,declaration:"我的存在能啟發他人。",freq:"啟發、光",choice:"分享一段自己的轉化經驗。",evidence:"有人因我的話而感到鼓舞。",transform:"啟發正在發生。",oil:"茉莉：靈魂啟發。"},
+  {day:16,declaration:"我與更大的集體能量連結。",freq:"群體、共鳴",choice:"參與一次社群互動。",evidence:"意外遇到能帶來靈感的人。",transform:"我正在群體能量場中。",oil:"廣藿香：與集體能量共鳴。"},
+  {day:17,declaration:"我的夢想是宇宙的夢想。",freq:"對齊、信任",choice:"寫下一句『我相信這會發生』。",evidence:"巧合支持這個夢想。",transform:"夢想已在路上。",oil:"玫瑰：夢想與愛的對齊。"},
+  {day:18,declaration:"我能夠承接更大的流入。",freq:"擴展、承接",choice:"允許自己想一個更大的目標。",evidence:"出現與大目標相關的線索。",transform:"我值得承接更多。",oil:"藍蓮花：承接高頻與靈性流入。"},
+  {day:19,declaration:"我的豐盛也能帶來他人的豐盛。",freq:"分享、擴散",choice:"主動給出一份幫助或資源。",evidence:"有人回饋給我禮物或善意。",transform:"能量是循環的。",oil:"天竺葵：分享與平衡。"},
+  {day:20,declaration:"我就是那個『已然的自己』。",freq:"整合、合一",choice:"用『已然的我』的口吻寫一句話。",evidence:"互動中出現呼應的跡象。",transform:"我已經是那個自己。",oil:"白松香：整合與神聖臨在。"},
+  {day:21,declaration:"我的內在與外在已經無縫對齊。",freq:"完成、圓滿",choice:"為自己舉行小小慶祝儀式。",evidence:"數字999或完成的符號出現。",transform:"這不是結束，而是新的開始。",oil:"乳香＋玫瑰：圓滿與新的開始。"}
+];

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>感恩日記</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script defer src="practice.js"></script>
+  <script defer src="app.js"></script>
+  <script defer src="chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>感恩日記</h1>
+    <div id="progress"></div>
+  </header>
+  <main>
+    <section id="practice">
+      <h2>今日練習</h2>
+      <div id="practice-content"></div>
+      <p id="oil"></p>
+    </section>
+    <section id="emoji-checkin">
+      <h2>今日狀態</h2>
+      <div class="emoji-buttons">
+        <button>😔</button>
+        <button>🙂</button>
+        <button>😌</button>
+        <button>🌟</button>
+        <button>✨</button>
+      </div>
+    </section>
+    <section id="chart-section">
+      <h2>能量甘草圖</h2>
+      <canvas id="lollipopChart"></canvas>
+    </section>
+  </main>
+  <footer>
+    <p>感恩日記 ✦ Powered by Enervi7 ©2025 彌悅</p>
+  </footer>
+</body>
+</html>
